@@ -35,7 +35,7 @@ References:
 
 ## Guide design
 
-* [FlashFry](https://github.com/mckennalab/FlashFry) ⭐ 83 | 🐛 4 | 🌐 Scala | 📅 2026-07-27 - \[software] - A command line tool for high-throughput design and screening of Cas9,Cas12a/Cpf1 and other CRISPR targets, with a focus on speed. Many design metrics are available, including common on and off-target scores.
+* [FlashFry](https://github.com/mckennalab/FlashFry) ⭐ 84 | 🐛 4 | 🌐 Scala | 📅 2026-07-27 - \[software] - A command line tool for high-throughput design and screening of Cas9,Cas12a/Cpf1 and other CRISPR targets, with a focus on speed. Many design metrics are available, including common on and off-target scores.
 * [DeepCRISPR](https://github.com/bm2-lab/DeepCRISPR) ⭐ 76 | 🐛 7 | 🌐 Python | 📅 2023-02-13 - \[Python, webserver] - A deep learning based prediction model for sgRNA on-target knockout efficacy and genome-wide off-target cleavage profile prediction.
 * [CLD](https://github.com/boutroslab/cld) ⭐ 38 | 🐛 4 | 🌐 Perl | 📅 2022-10-07 - \[software] - CRISPR library designer (CLD), a software for multispecies design of single guide RNA libraries
 * [Crisflash](https://github.com/crisflash/crisflash) ⭐ 32 | 🐛 4 | 🌐 C | 📅 2020-10-16- \[software] - A software to generate CRISPR guide RNAs against genomes annotated with individual variation.
@@ -110,7 +110,7 @@ References:
 All-in-one platforms for planning, simulating and documenting cloning and genome engineering workflows, including CRISPR-based strain construction.
 
 * [pydna](https://github.com/pydna-group/pydna) ⭐ 234 | 🐛 69 | 🌐 Python | 📅 2026-11-23 - \[python] - A Python library to simulate and document reproducible cloning strategies, including CRISPR-Cas9 cut simulation and CRISPR-mediated engineering. [BMC Bioinfo](https://doi.org/10.1186/s12859-015-0544-x)
-* [OpenCloning](https://opencloning.org) - \[webserver] - An open-source web application to plan and document cloning and genome engineering, including CRISPR-based strain engineering. [code](https://github.com/manulera/OpenCloning) ⭐ 65 | 🐛 116 | 🌐 JavaScript | 📅 2026-11-23
+* [OpenCloning](https://opencloning.org) - \[webserver] - An open-source web application to plan and document cloning and genome engineering, including CRISPR-based strain engineering. [code](https://github.com/manulera/OpenCloning) ⭐ 65 | 🐛 124 | 🌐 JavaScript | 📅 2026-11-24
 * [Benchling](https://benchling.com/crispr) - \[webserver] - A platform for sequence design and lab documentation that can also design CRISPR gRNAs by analyzing target location, specificity, and efficiency.
 * [SeqBench](https://seqbench.com) - \[webserver, commercial] - A browser-based sequence workbench with a CRISPR gRNA designer alongside cloning simulation, primer design, and a REST/MCP API.
 
@@ -227,4 +227,4 @@ All-in-one platforms for planning, simulating and documenting cloning and genome
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._

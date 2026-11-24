@@ -19,7 +19,7 @@
             "open_issues": 4,
             "owner": "mckennalab",
             "repo": "FlashFry",
-            "stars": 83,
+            "stars": 84,
             "topics": [
               "bioinformatics",
               "crispr",
@@ -248,8 +248,8 @@
             "id": 413037153,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T14:48:54Z",
-            "open_issues": 116,
+            "last_commit": "2026-11-24T03:32:29Z",
+            "open_issues": 124,
             "owner": "OpenCloning",
             "repo": "OpenCloning",
             "stars": 65,
@@ -795,7 +795,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T22:38:46.959Z",
+    "last_updated": "2026-11-24T21:11:10.098Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of software/websites/databases/other stuff for genome engineering",
