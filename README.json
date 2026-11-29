@@ -248,8 +248,8 @@
             "id": 413037153,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:52:08Z",
-            "open_issues": 122,
+            "last_commit": "2026-11-29T09:19:29Z",
+            "open_issues": 120,
             "owner": "OpenCloning",
             "repo": "OpenCloning",
             "stars": 65,
@@ -507,8 +507,8 @@
             "id": 728801533,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T05:23:30Z",
-            "open_issues": 14,
+            "last_commit": "2026-11-28T23:59:18Z",
+            "open_issues": 12,
             "owner": "ArcInstitute",
             "repo": "ScreenPro2",
             "stars": 35,
@@ -795,7 +795,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:57:25.353Z",
+    "last_updated": "2026-11-29T19:13:59.092Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of software/websites/databases/other stuff for genome engineering",
@@ -807,7 +807,7 @@
       "open_issues": 3,
       "owner": "davidliwei",
       "repo": "awesome-CRISPR",
-      "stars": 586,
+      "stars": 587,
       "topics": [
         "awesome",
         "awesome-list",
