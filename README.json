@@ -211,7 +211,7 @@
             "open_issues": 69,
             "owner": "pydna-group",
             "repo": "pydna",
-            "stars": 234,
+            "stars": 235,
             "topics": [
               "anaconda",
               "assembly-strategies",
@@ -248,8 +248,8 @@
             "id": 413037153,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T09:19:29Z",
-            "open_issues": 120,
+            "last_commit": "2026-11-30T18:19:06Z",
+            "open_issues": 118,
             "owner": "OpenCloning",
             "repo": "OpenCloning",
             "stars": 65,
@@ -507,8 +507,8 @@
             "id": 728801533,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T23:59:18Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-30T20:41:35Z",
+            "open_issues": 13,
             "owner": "ArcInstitute",
             "repo": "ScreenPro2",
             "stars": 35,
@@ -795,7 +795,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:13:59.092Z",
+    "last_updated": "2026-12-01T00:04:30.615Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of software/websites/databases/other stuff for genome engineering",
