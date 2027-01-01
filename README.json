@@ -45,7 +45,7 @@
             "open_issues": 7,
             "owner": "bm2-lab",
             "repo": "DeepCRISPR",
-            "stars": 76,
+            "stars": 74,
             "topics": []
           },
           "first_seen": "2026-08-28T21:25:36.694Z"
@@ -63,7 +63,7 @@
             "language": "Perl",
             "license": "GPL-2.0",
             "last_commit": "2022-10-07T15:46:01Z",
-            "open_issues": 4,
+            "open_issues": 3,
             "owner": "boutroslab",
             "repo": "cld",
             "stars": 38,
@@ -207,11 +207,11 @@
             "id": 30285498,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T14:29:50Z",
-            "open_issues": 69,
+            "last_commit": "2026-12-22T05:39:10Z",
+            "open_issues": 74,
             "owner": "pydna-group",
             "repo": "pydna",
-            "stars": 235,
+            "stars": 238,
             "topics": [
               "anaconda",
               "assembly-strategies",
@@ -248,11 +248,11 @@
             "id": 413037153,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T07:42:21Z",
-            "open_issues": 134,
+            "last_commit": "2026-12-30T15:39:22Z",
+            "open_issues": 113,
             "owner": "OpenCloning",
             "repo": "OpenCloning",
-            "stars": 65,
+            "stars": 71,
             "topics": []
           },
           "first_seen": "2026-08-28T21:25:36.694Z"
@@ -563,7 +563,7 @@
             "open_issues": 0,
             "owner": "lingfeiwang",
             "repo": "normalisr",
-            "stars": 22,
+            "stars": 23,
             "topics": [
               "association-testing",
               "causal-inference",
@@ -733,7 +733,7 @@
             "open_issues": 7,
             "owner": "ctSkennerton",
             "repo": "minced",
-            "stars": 129,
+            "stars": 128,
             "topics": [
               "bioinformatics",
               "crispr"
@@ -757,7 +757,7 @@
             "open_issues": 5,
             "owner": "CRISPRlab",
             "repo": "CRISPRdisco",
-            "stars": 33,
+            "stars": 32,
             "topics": []
           },
           "first_seen": "2026-08-28T21:25:36.694Z"
@@ -795,7 +795,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T09:01:16.914Z",
+    "last_updated": "2027-01-01T18:54:09.581Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of software/websites/databases/other stuff for genome engineering",
@@ -807,7 +807,7 @@
       "open_issues": 4,
       "owner": "davidliwei",
       "repo": "awesome-CRISPR",
-      "stars": 587,
+      "stars": 585,
       "topics": [
         "awesome",
         "awesome-list",
